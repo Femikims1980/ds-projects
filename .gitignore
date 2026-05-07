@@ -1,4 +1,4 @@
-# Python
+# ── Python ───────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *.pyo
@@ -14,12 +14,48 @@ build/
 .venv
 env/
 venv/
+ENV/
 
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb_checkpoints
+profile_default/
+ipython_config.py
 
-# Data files (keep raw data out of git)
+# ── R ────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+renv/library/
+renv/local/
+renv/lock/
+renv/.cache/
+packrat/lib/
+packrat/src/
+
+# R outputs
+*.Rout
+*-Ex.R
+
+# ── SQL / PostgreSQL ─────────────────────────────────────
+# Connection configs with credentials
+database.ini
+db_config.ini
+pgpass
+.pgpass
+*.env
+config/db.*
+config/secrets.*
+.secrets
+
+# SQL dump files (can be large)
+*.dump
+*.sql.gz
+*.backup
+
+# ── Data files ───────────────────────────────────────────
 *.csv
 *.xlsx
 *.xls
@@ -27,20 +63,26 @@ venv/
 *.feather
 *.pkl
 *.pickle
+*.rds
+*.RData
 data/raw/
 data/processed/
+data/external/
 
-# Model artifacts
+# ── Model artifacts ──────────────────────────────────────
 *.h5
 *.pt
 *.pth
 *.ckpt
 models/
 
-# IDE
+# ── IDE ──────────────────────────────────────────────────
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# ── OS ───────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+desktop.ini

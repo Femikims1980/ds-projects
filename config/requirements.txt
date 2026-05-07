@@ -1,0 +1,32 @@
+# Core
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+
+# NLP
+spacy
+transformers
+nltk
+
+# PostgreSQL
+psycopg2-binary
+sqlalchemy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Jupyter
+jupyterlab
+ipykernel
+
+# Utilities
+python-dotenv
+pyyaml
+tqdm
